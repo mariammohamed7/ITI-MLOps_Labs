@@ -1,0 +1,9 @@
+data:
+  path: data/train.csv
+  test_size: 0.2
+  random_state: 42
+
+model:
+  type: random_forest
+  n_estimators: 100
+  max_depth: 5
